@@ -13,6 +13,11 @@ An experimental MCP server that interacts with Google Analytics APIs.
 - “Create a $5,000 marketing plan based on channel performance”
 
 ## Recipe
+### Tool check
+- Prefer MCP via `google-analytics-mcp`.
+- If MCP isn’t available, use GA4 API credentials or request an export.
+
+### Steps
 1) Install/Run the MCP server (follow repo instructions)
 2) Connect your GA property via credentials
 3) Test basic queries (users, sessions, revenue)

@@ -9,9 +9,18 @@ description: "SEO/GEO execution playbooks and prompts. Use for SEO strategy, bac
 Use this skill to execute repeatable SEO and AI‑visibility workflows. It provides battle‑tested playbooks and prompts for backlinks, pSEO, technical fixes, and quick‑win audits.
 
 ## Quick start
-1) Identify the request type (backlinks, pSEO, technical, analytics, AI visibility).  
-2) Open the matching reference file in `references/`.  
-3) Execute the recipe as written; capture outputs and checklist items.
+1) Read `TOOLING.md` and verify tool access (MCP/API/CSV).  
+2) Identify the request type (backlinks, pSEO, technical, analytics, AI visibility).  
+3) Open the matching reference file in `references/`.  
+4) Execute the recipe as written; capture outputs and checklist items.
+
+## Tooling & execution
+- Preferred tool access: **MCP** (Ahrefs + GA4) and **GSC API** (custom MCP or direct API).  
+- For site changes: **Shopify theme repo → PR** (preferred), Admin API as fallback.
+- If access is missing, **fail gracefully**:
+  - Ask for credentials or a CSV export.
+  - If repo access is missing, draft changes and hand off patches.
+- Always confirm target **property/site/domain** before pulling data or making changes.
 
 ## Decision guide
 - **Backlinks / directories / citations** → `01-270-free-backlinks-in-24-hours.md`, `12-27-launchpad-directories.md`, `13-modern-backlink-mix-geo.md`, `16-backlink-platforms.md`

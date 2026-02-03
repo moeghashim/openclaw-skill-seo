@@ -8,14 +8,18 @@ last_updated: "2026-02-02"
 Increase traffic in ~30 days by aligning content with queries that already generate impressions.
 
 ## Recipe
-1. GSC → Performance → Search results
-2. Open a specific URL (page filter)
-3. Find queries with:
+### Tool check
+- If GSC API/MCP access is available, pull URL‑level queries.
+- If not, request a GSC CSV export (Performance → Search results).
+
+### Steps
+1. Open a specific URL (page filter)
+2. Find queries with:
    - high impressions
    - low clicks/CTR
    - **not mentioned** in content
-4. Add a short section that answers that query
-5. Update title/meta if the query changes framing
+3. Add a short section that answers that query
+4. Update title/meta if the query changes framing
 
 ## Why it works
 You’re already being shown for the query; you’re just not winning the click or satisfying intent.

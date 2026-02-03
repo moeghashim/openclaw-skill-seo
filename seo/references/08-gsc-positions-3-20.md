@@ -10,11 +10,14 @@ Find keywords where you already rank **#3–#20** and push them into the top res
 This workflow is commonly shared as a quick-win method for GSC optimization.
 
 ## Recipe (15–45 minutes)
-1. Open Google Search Console → **Performance** → **Search results**
-2. Set date range: **Last 28 days**
-3. Export queries
-4. Filter rows where **Position is between 3 and 20**
-5. Group by landing page and prioritize:
+### Tool check
+- If GSC API/MCP access is available, pull queries for last 28 days.
+- If not, request a GSC CSV export (Performance → Search results).
+
+### Steps
+1. Get query data for **Last 28 days**
+2. Filter rows where **Position is between 3 and 20**
+3. Group by landing page and prioritize:
    - high impressions
    - decent CTR but not great
    - commercial intent queries

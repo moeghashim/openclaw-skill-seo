@@ -15,6 +15,11 @@ Reference article: il.ly “Blitz SEO”
 - You can build links + internal boosts quickly
 
 ## Sprint plan
+### Tooling & execution
+- Preferred: Shopify **theme repo** workflow (branch → edit Liquid/JSON → PR).
+- Fallback: Shopify **Admin API** for page/metafield updates.
+- If neither is available, draft changes and hand off patches.
+
 ### Day 1–3: Choose the battlefield
 - 1 hero page (or build one)
 - 1 primary keyword + 2 secondary
@@ -33,6 +38,12 @@ Reference article: il.ly “Blitz SEO”
 - test title tag variants (CTR)
 - improve time-to-value
 - add FAQs and clarifying sections
+
+## Execution notes (Shopify)
+- **Theme repo path**: edit templates/sections/snippets for the hero page.
+- Create a branch per sprint day or per milestone, then open a PR.
+- If using Admin API: create/update pages, metafields, or JSON templates cautiously.
+- Always confirm the exact page URL/handle before editing.
 
 ## Daily checklist
 - [ ] ship 1 small improvement

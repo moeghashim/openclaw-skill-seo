@@ -16,6 +16,11 @@ Ahrefs provides a local MCP server repo (and notes about key types).
 2) **Local MCP server** (run on your machine; requires API v3 keys, per Ahrefs repo notes)
 
 ## Recipe (high level)
+### Tool check
+- Prefer MCP via `ahrefs-mcp-server`.
+- If MCP isn’t available, use Ahrefs API v3 credentials directly.
+
+### Steps
 1. Read Ahrefs MCP “Introduction” and the client-specific instructions (ChatGPT/Claude/etc.)
 2. Connect your Ahrefs account / key as required
 3. Validate by running a simple request (“show backlinks for domain X”)
